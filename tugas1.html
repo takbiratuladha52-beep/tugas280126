@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabel Data Siswa</title>
+
+  <!-- Bootstrap 5.3 -->
+  <link href="css/bootstrap.min.css"  rel="stylesheet" >
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+  <!-- Judul -->
+  <h2 class="text-center mb-4">Tabel Data Siswa</h2>
+
+  <!-- Tabel -->
+  <div class="table-responsive">
+    <table class="table table-striped table-bordered table-hover text-center align-middle">
+      <thead class="table-dark">
+        <tr>
+          <th>No</th>
+          <th>Foto</th>
+          <th>Nama</th>
+          <th>Kelas</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>
+            <img src="foto arsyafina.jfif" class="rounded-circle img-fluid" style="max-width:80px;">
+          </td>
+          <td>Arsyafina</td>
+          <td>X RPL</td>
+          <td>
+            <span class="badge bg-success">Aktif</span>
+          </td>
+          <td>
+            <button class="btn btn-warning btn-sm">Edit</button>
+            <button class="btn btn-danger btn-sm">Hapus</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>
+            <img src="fotoadha.jpeg" class="rounded-circle img-fluid" style="max-width:80px;">
+          </td>
+          <td>Adha</td>
+          <td>X TKJ</td>
+          <td>
+            <span class="badge bg-warning text-dark">Izin</span>
+          </td>
+          <td>
+            <button class="btn btn-warning btn-sm">Edit</button>
+            <button class="btn btn-danger btn-sm">Hapus</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>
+            <img src="fotoyuda.jfif" class="rounded-circle img-fluid" style="max-width:80px;">
+          </td>
+          <td>Yuda</td>
+          <td>X TSM</td>
+          <td>
+            <span class="badge bg-danger">Sakit</span>
+          </td>
+          <td>
+            <button class="btn btn-warning btn-sm">Edit</button>
+            <button class="btn btn-danger btn-sm">Hapus</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Tombol Bawah -->
+  <div class="text-center mt-4">
+    <button class="btn btn-primary">Simpan</button>
+    <button class="btn btn-outline-info">Detail</button>
+  </div>
+
+</div>
+
+</body>
+</html>
